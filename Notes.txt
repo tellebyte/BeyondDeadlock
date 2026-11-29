@@ -1,0 +1,43 @@
+PT FINAL PROJECT - GROUP 3 - WORKING NOTES
+==========================================
+
+RUN
+  python src/main.py          (needs Python 3.8+ with Tkinter; optional: pip install pillow)
+
+BEFORE SUBMITTING (TODO)
+  [ ] src/pages/about.py : real course, instructor, member names/roles, references, disclosure text
+  [ ] src/images/        : add About1-3.jpg, Bg1-3.jpg, Step1-4.jpg, sd_banner.jpg
+                           (the app works without them; pages just skip missing pictures)
+  [ ] docs/screenshots/  : take the 6 screenshots listed below
+  [ ] docs/TESTING EVIDENCE.pdf and docs/USER GUIDE.pdf
+  [ ] Every member can explain banker_logic.py (safety check + request check) in the demo
+
+TEST CASES (use Simulator > "Sample inputs" > Load & Run, or type the values yourself)
+  TC1  Safe state 5x4          -> tc1_1_safe_state_5x4_simulator.png   (Simulator page)
+                                  tc1_2_safe_state_5x4_dashboard.png   (Dashboard page)
+       Total [3,14,12,12]   expected Available [1,5,2,0]
+       Expected: SAFE STATE, safe sequence P0 -> P2 -> P1 -> P3 -> P4
+
+  TC2  Unsafe state 3x2        -> tc2_1_unsafe_state_3x2_simulator.png
+                                  tc2_2_unsafe_state_3x2_dashboard.png
+       Total [3,3]          expected Available [0,1]
+       Expected: UNSAFE STATE, blocked P0, P1, P2 (no process has Need <= Work)
+
+  TC3  Resource request 4x3    -> tc3_1_resource_request_4x3_popup.png   (dialog after "Test Request")
+                                  tc3_2_resource_request_4x3_updated.png (after "Grant if Safe (commit)")
+       Total [10,5,7]       expected Available [3,3,4], safe sequence P1 -> P3 -> P0 -> P2
+       Request P1 [1,0,2]   -> Request<=Need PASS, Request<=Available PASS, tentative state SAFE -> GRANT
+       More requests to try on this system:
+         P0 [0,2,0]         -> GRANT/WAIT result is computed (see the safety trace)
+         P0 [8,0,0]         -> DENY  (exceeds Need)
+         P3 [3,3,0]         -> WAIT  (more than Available)
+
+DESIGN NOTES
+  * The scan restarts from the first unfinished process after every completion, so the classic 5x3
+    example gives P1 -> P3 -> P0 -> P2 -> P4. That is a valid safe sequence. A different valid order
+    (e.g. P1 -> P3 -> P4 -> P0 -> P2) is also correct; safe sequences are not unique.
+  * check_resource_request() never modifies its inputs. The GUI commits only when you press
+    "Grant if Safe (commit)".
+  * Validation rules: values are whole numbers >= 0, Allocation <= Max, Max <= Total,
+    column sums of Allocation <= Total.
+  * Limits: 12 processes, 8 resource types (change MAX_PROCESSES / MAX_RESOURCES in banker_models.py).
