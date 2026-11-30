@@ -329,24 +329,24 @@ BEYOND DEADLOCK can be expanded with additional learning and simulation capabili
 <table align="center">
   <tr>
     <td align="center">
-      <img src="docs/team/camss.jpg" width="150" alt="Camss"><br>
-      <strong>Camss</strong>
+      <img src="docs/team/camss.jpg" width="150" alt="Camille Epa"><br>
+      <strong>Camille Epa</strong>
     </td>
     <td align="center">
-      <img src="docs/team/haze.jpg" width="150" alt="Haze"><br>
-      <strong>Haze</strong>
+      <img src="docs/team/haze.jpg" width="150" alt="Haze Albuñan"><br>
+      <strong>Haze Albuñan</strong>
     </td>
     <td align="center">
-      <img src="docs/team/istell.jpg" width="150" alt="Istell"><br>
-      <strong>Istell</strong>
+      <img src="docs/team/istell.jpg" width="150" alt="Kristelle Panganiban"><br>
+      <strong>Kristelle Panganiban</strong>
     </td>
     <td align="center">
-      <img src="docs/team/rodaa.jpg" width="150" alt="Roda"><br>
-      <strong>Roda</strong>
+      <img src="docs/team/rodaa.jpg" width="150" alt="Rodalyn Ebora"><br>
+      <strong>Rodalyn Ebora</strong>
     </td>
     <td align="center">
-      <img src="docs/team/ronabs.jpg" width="150" alt="Ronabs"><br>
-      <strong>Ronabs</strong>
+      <img src="docs/team/ronabs.jpg" width="150" alt="Ronabel Doliente"><br>
+      <strong>Ronabel Doliente</strong>
     </td>
   </tr>
 </table>
