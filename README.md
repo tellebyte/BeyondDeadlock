@@ -326,48 +326,30 @@ BEYOND DEADLOCK can be expanded with additional learning and simulation capabili
 
 ## 👥 The Team
 
-BEYOND DEADLOCK is developed by **Group 3** as part of the PT Final Project.
-
-<p align="center">
-  <strong>Behind every successful project is a team working toward one goal.</strong>
-  <br>
-  <sub>Meet the people behind BEYOND DEADLOCK.</sub>
-</p>
-
-<table align="center">
+<table>
   <tr>
     <td align="center">
-      <img src="docs/team/camss.jpg" width="150" alt="Team Member 1">
-      <br>
-      <strong>Team Member 1</strong>
+      <img src="docs/team/camss.jpg" width="150"><br>
+      <b>Camss</b>
     </td>
     <td align="center">
-      <img src="docs/team/haze.jpg" width="150" alt="Team Member 2">
-      <br>
-      <strong>Team Member 2</strong>
+      <img src="docs/team/haze.jpg" width="150"><br>
+      <b>Haze</b>
     </td>
     <td align="center">
-      <img src="docs/team/istell.jpg" width="150" alt="Team Member 3">
-      <br>
-      <strong>Team Member 3</strong>
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <img src="docs/team/rodaa.jpg" width="150" alt="Team Member 4">
-      <br>
-      <strong>Team Member 4</strong>
+      <img src="docs/team/istell.jpg" width="150"><br>
+      <b>Istell</b>
     </td>
     <td align="center">
-      <img src="docs/team/ronabs.jpg" width="150" alt="Team Member 5">
-      <br>
-      <strong>Team Member 5</strong>
+      <img src="docs/team/rodaa.jpg" width="150"><br>
+      <b>Roda</b>
     </td>
-    <td></td>
+    <td align="center">
+      <img src="docs/team/ronabs.jpg" width="150"><br>
+      <b>Ronabs</b>
+    </td>
   </tr>
 </table>
-
----
 
 ## 💙 A Little Appreciation
 
