@@ -326,27 +326,27 @@ BEYOND DEADLOCK can be expanded with additional learning and simulation capabili
 
 ## 👥 The Team
 
-<table>
+<table align="center">
   <tr>
     <td align="center">
-      <img src="docs/team/camss.jpg" width="150"><br>
-      <b>Camille Epa</b>
+      <img src="docs/team/camss.jpg" width="150" alt="Camss"><br>
+      <strong>Camss</strong>
     </td>
     <td align="center">
-      <img src="docs/team/haze.jpg" width="150"><br>
-      <b>Haze Albuñan</b>
+      <img src="docs/team/haze.jpg" width="150" alt="Haze"><br>
+      <strong>Haze</strong>
     </td>
     <td align="center">
-      <img src="docs/team/istell.jpg" width="150"><br>
-      <b>Kristelle Panganiban</b>
+      <img src="docs/team/istell.jpg" width="150" alt="Istell"><br>
+      <strong>Istell</strong>
     </td>
     <td align="center">
-      <img src="docs/team/rodaa.jpg" width="150"><br>
-      <b>Rodalyn Ebora</b>
+      <img src="docs/team/rodaa.jpg" width="150" alt="Roda"><br>
+      <strong>Roda</strong>
     </td>
     <td align="center">
-      <img src="docs/team/ronabs.jpg" width="150"><br>
-      <b>Ronabel Doliente</b>
+      <img src="docs/team/ronabs.jpg" width="150" alt="Ronabs"><br>
+      <strong>Ronabs</strong>
     </td>
   </tr>
 </table>
