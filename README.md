@@ -330,23 +330,23 @@ BEYOND DEADLOCK can be expanded with additional learning and simulation capabili
   <tr>
     <td align="center">
       <img src="docs/team/camss.jpg" width="150"><br>
-      <b>Camss</b>
+      <b>Camille Epa</b>
     </td>
     <td align="center">
       <img src="docs/team/haze.jpg" width="150"><br>
-      <b>Haze</b>
+      <b>Haze Albuñan</b>
     </td>
     <td align="center">
       <img src="docs/team/istell.jpg" width="150"><br>
-      <b>Istell</b>
+      <b>Kristelle Panganiban</b>
     </td>
     <td align="center">
       <img src="docs/team/rodaa.jpg" width="150"><br>
-      <b>Roda</b>
+      <b>Rodalyn Ebora</b>
     </td>
     <td align="center">
       <img src="docs/team/ronabs.jpg" width="150"><br>
-      <b>Ronabs</b>
+      <b>Ronabel Doliente</b>
     </td>
   </tr>
 </table>
